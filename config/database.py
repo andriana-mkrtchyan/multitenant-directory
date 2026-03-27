@@ -2,7 +2,7 @@ import psycopg2
 
 DB_HOST     = "localhost"
 DB_USER     = "postgres"
-DB_PASSWORD = "1909"
+DB_PASSWORD = "..."
 
 SHARD_DATABASES = {
     0: "multitenant_shard_0",
